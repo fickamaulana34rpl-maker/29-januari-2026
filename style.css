@@ -1,0 +1,37 @@
+/*Selector Tag HTML*/
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: beige;
+}
+
+h1 {
+    color: rgb(61, 61, 115);
+    font-size: 24px;
+}
+
+p {
+    color : rgb(128, 73, 103);
+    text-transform: capitalize;
+    border-color: aquamarine;
+
+}
+/*Selector Class*/
+.red {
+    background-color: rgb(85, 64, 64);;
+    font-size: 20px;
+}
+
+.tulisan-miring{
+    font-style: italic;
+}
+.tebal{
+    font-weight: bold;
+}
+.garis-bawah{
+    text-decoration: underline;
+}
+/*Selector ID*/
+#huruf-besar{
+    text-transform: uppercase;
+    border: 2px solid;
+}
